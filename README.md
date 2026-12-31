@@ -2,6 +2,10 @@
 
 線上逛大補包：https://lunai451358.github.io/muse-dabubao/　｜　[English](README.en.md)
 
+| 網站版 | 遊戲版（測試中） |
+|---|---|
+| [![大補包網站](images/site.jpg)](https://lunai451358.github.io/muse-dabubao/) | [![大補包遊戲版](images/game.jpg)](https://lunai451358.github.io/muse-dabubao/game/) |
+
 不知道 Muse 能做什麼？把這份檔案丟給 AI，打「幫我挑」，它會先問你幾個問題，再挑出最適合你的 5 種用法，每種都附一句可以直接貼給 Muse 的指令。
 
 ![怎麼用大補包](漫畫/漫畫_怎麼用大補包.png)
