@@ -1963,7 +1963,7 @@ You were asked to "pick for me" from this Muse use-case menu. Iron rules: (1) ne
 - 近似組：AI規矩設定
 - 證據等級：真人分享（我們未實測）
 - 分數：★
-- 出處：@zcubehi｜https://www.threads.com/@zcubehi/post/DhRlCjWDu1_
+- 出處：@zcubehi｜<https://www.threads.com/@zcubehi/post/DhRlCjWDu1_>
 
 #### R-007　應援跑馬燈
 - ID：R-007
@@ -2552,7 +2552,7 @@ You were asked to "pick for me" from this Muse use-case menu. Iron rules: (1) ne
 
 #### R-046　收藏影片拆招式庫
 - ID：R-046
-- 用法：收藏影片拆招式庫（作者請 Muse 把收藏的按摩影片辨識後拆成招式資料庫，記錄動作細節與作用的肌肉）
+- 用法：收藏影片拆招式庫（作者用 Antigravity 把收藏的按摩影片辨識後拆成招式資料庫，記錄動作細節與作用的肌肉；原文沒講 Muse，這裡是我們照同樣做法改成 Muse 版的建議）
 - 適合誰：大眾
 - 難易度：進階
 - 風險：中
@@ -2561,7 +2561,7 @@ You were asked to "pick for me" from this Muse use-case menu. Iron rules: (1) ne
 - 降風險做法：內容僅供參考，不當醫療建議；確認素材授權，不重製受版權保護的內容；權限先給最小、先只讀，連接或安裝前先看它列的清單。照指令讓 Muse 先列評估、你核准才動手。
 - 常見需求：否
 - 近似組：無
-- 證據等級：真人分享（我們未實測）
+- 證據等級：推測
 - 分數：★
 - 出處：@ryantaang｜https://www.threads.net/t/DhBMSV0k28z
 
@@ -2852,7 +2852,7 @@ You were asked to "pick for me" from this Muse use-case menu. Iron rules: (1) ne
 
 #### R-066　家電補助檢核器
 - ID：R-066
-- 用法：家電補助檢核器（作者做了家電補助檢核器，選好規格、能效與是否回收舊機，就能算出補助與貨物稅退稅，並附申請文件清單）
+- 用法：家電補助檢核器（作者做了家電補助檢核器，選好規格、能效與是否回收舊機，就能算出補助與貨物稅退稅，並附申請文件清單；注意時效：原文寫購買與回收舊機要在 2026/12/31 前完成、申請到 2027/01/31，現在購買期限已過，照做前先查有沒有新的補助）
 - 適合誰：大眾
 - 難易度：中等
 - 風險：中
