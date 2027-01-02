@@ -23,7 +23,7 @@ Don't want to answer questions? Say "give me the safest ones first".
 | File | What's in it | For |
 |---|---|---|
 | [Muse大補包_精簡版.md](Muse大補包_精簡版.md) (Lite) | 54 common use cases we're most confident about | Beginners |
-| [Muse大補包_完整版.md](Muse大補包_完整版.md) (Full) | 247 use cases (including 120 that other people have done or collected), adding video, social media and other advanced ones, plus troubleshooting | People who want to see everything and choose |
+| [Muse大補包_完整版.md](Muse大補包_完整版.md) (Full) | 255 use cases (including 128 that other people have done or collected), adding video, social media and other advanced ones, plus troubleshooting | People who want to see everything and choose |
 
 An English version of the Lite file is also available: [Muse_Starter_Pack_Lite_EN.md](Muse_Starter_Pack_Lite_EN.md).
 
@@ -67,7 +67,7 @@ If you are the original author of an entry and would like it removed, open an [I
 
 ## About
 
-- Not an official Muse or Meta project. Content collected from public posts and our own testing. Data as of 2027-01-02, version v0.6.0.
+- Not an official Muse or Meta project. Content collected from public posts and our own testing. Data as of 2027-01-03, version v0.6.1.
 - Muse features and settings may change. Follow the app.
 - Made by lun.ai58 (Threads)
 - License: CC BY 4.0. Free to use, adapt and share; please credit lun.ai58 (see [LICENSE](LICENSE)).
